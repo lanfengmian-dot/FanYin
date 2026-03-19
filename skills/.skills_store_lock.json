@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "novel-to-drama-script": {
+      "name": "Novel To Drama Script",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=novel-to-drama-script",
+      "source": "skillhub",
+      "version": "1.0.0"
+    }
+  }
+}
